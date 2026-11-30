@@ -8,6 +8,8 @@ pre: " <b> 3.3. </b> "
 
 ## AWS Cost Optimization – Làm thế nào để tiết kiệm chi phí trên AWS?
 
+Link bài viết gốc: [Xem trên AWS Study Group (Facebook)](https://www.facebook.com/groups/awsstudygroupfcj/posts/2352451235519835)
+
 Khi sử dụng AWS, có bao giờ mọi người thắc mắc tại sao ứng dụng không có nhiều người truy cập nhưng hóa đơn hàng tháng vẫn tăng?
 
 Đôi khi nguyên nhân không nằm ở lượng người dùng mà đến từ việc quản lý tài nguyên chưa hợp lý, chẳng hạn như quên tắt EC2, sử dụng cấu hình máy chủ quá lớn hoặc lưu trữ những dữ liệu không còn cần thiết.

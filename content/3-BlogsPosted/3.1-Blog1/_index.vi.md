@@ -8,6 +8,8 @@ pre: " <b> 3.1. </b> "
 
 ## Tụi mình đóng cổng 22 rồi mà vẫn vào server ngon lành
 
+Link bài viết gốc: [Xem trên AWS Study Group (Facebook)](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2352733262158299&hoisted_section_header_type=recently_seen)
+
 Hồi đầu làm đồ án nhóm, cả team 5 người xài chung một cái EC2. Mình tạo key pair, tải file .pem về, rồi gửi vô group chat cho mọi người. Nghe quen không? Rồi có bạn lưu file đó trong Downloads, có bạn gửi lại cho bạn khác, có bạn đổi máy là mất luôn. Mình ngồi nhìn Security Group mở port 22 cho "mọi IP cho tiện demo" mà thấy hơi rờn rợn.
 
 Lúc đó mình mới nghiêm túc đọc về Session Manager của Systems Manager. Cái mình thích nhất là cách nó đảo ngược chiều kết nối. Bình thường mình mở cửa cho người ngoài gõ vào. Còn ở đây, con EC2 tự cầm điện thoại gọi ra cho AWS (SSM Agent chủ động kết nối ra các endpoint của Systems Manager qua HTTPS), còn mình chỉ việc mở phiên từ Console hoặc CLI. Theo tài liệu của AWS thì cách này không cần mở inbound port, không cần bastion host và không cần giữ SSH key. Security Group của tụi mình giờ không có rule nào cho port 22, nhìn sạch hẳn.

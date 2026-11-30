@@ -8,6 +8,8 @@ pre: " <b> 3.1. </b> "
 
 ## We Closed Port 22 and Still Access Our Server Smoothly
 
+Original post: [View on AWS Study Group (Facebook)](https://www.facebook.com/groups/660548818043427/?multi_permalinks=2352733262158299&hoisted_section_header_type=recently_seen)
+
 When our team first started working on our group project, all 5 of us shared a single EC2 instance. I created a key pair, downloaded the .pem file, and dropped it into our group chat. Sound familiar? One teammate left it sitting in Downloads, another forwarded it along, and someone else lost it after switching laptops. Looking at a Security Group with port 22 open to "every IP for easy demos" felt pretty unsettling.
 
 That was when I started reading seriously about AWS Systems Manager Session Manager. What I like most is how it reverses the connection direction. Normally, you open a door and let outsiders knock. Here, the EC2 instance initiates the call out to AWS (the SSM Agent connects outbound to Systems Manager endpoints over HTTPS), and I simply open a session from the Console or CLI. According to AWS documentation, this removes the need for open inbound ports, bastion hosts, and SSH keys. Our Security Group now has zero rules for port 22, and it looks so much cleaner.

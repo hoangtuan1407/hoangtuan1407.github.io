@@ -8,6 +8,8 @@ pre: " <b> 3.2. </b> "
 
 ## Order Confirmation Emails Worked on My Machine, Silent for Customers
 
+Original post: [View on AWS Study Group (Facebook)](https://www.facebook.com/groups/660548818043427?multi_permalinks=2353316268766665&hoisted_section_header_type=recently_seen)
+
 A slightly funny story. I finished writing the order invoice email function for our shop, tested it with my own email address, and the email landed right away looking great. I showed it off to the team. A teammate placed a test order with their email, waited and waited, and nothing arrived. I checked the backend logs — no errors. Checked the code — nothing wrong. After scratching my head for a while, it finally clicked: on a new AWS account, Amazon SES always starts in sandbox mode.
 
 What does sandbox mean? According to the docs, in this mode you can only send to verified email addresses (and the mailbox simulator), up to 200 emails per day. My email worked because I had already verified it; my teammate's had not been verified. Our workaround for the demo was pre-verifying our test recipient addresses in SES Identities. To send to real customers, you must request production access.

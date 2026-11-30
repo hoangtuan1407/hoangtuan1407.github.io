@@ -8,6 +8,8 @@ pre: " <b> 3.2. </b> "
 
 ## Email xác nhận đơn hàng chạy ngon trên máy mình, gửi cho khách thì im re
 
+Link bài viết gốc: [Xem trên AWS Study Group (Facebook)](https://www.facebook.com/groups/660548818043427?multi_permalinks=2353316268766665&hoisted_section_header_type=recently_seen)
+
 Chuyện hơi buồn cười. Mình viết xong hàm gửi email hóa đơn cho shop, test bằng email của chính mình thì thư về ngay, đẹp luôn. Mình khoe với nhóm. Một bạn đặt thử đơn bằng email của bạn ấy, đợi mãi không thấy gì. Mình mở log backend, không có lỗi. Mở code, không sai. Ngồi gãi đầu một lúc mới nhớ ra: tài khoản AWS mới thì SES luôn nằm trong sandbox.
 
 Sandbox nghĩa là gì? Theo tài liệu thì ở chế độ này bạn chỉ gửi được tới những địa chỉ đã verify (và mailbox simulator), tối đa 200 thư mỗi ngày. Mail của mình chạy được vì mình đã verify rồi. Mail của bạn kia thì chưa. Cách tụi mình xử lý lúc demo là verify sẵn mấy email nhận thử trong SES Identities. Muốn gửi cho khách thật thì phải gửi yêu cầu production access.

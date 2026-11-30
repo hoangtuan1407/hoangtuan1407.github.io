@@ -8,6 +8,8 @@ pre: " <b> 3.3. </b> "
 
 ## AWS Cost Optimization – How to Save Money on AWS?
 
+Original post: [View on AWS Study Group (Facebook)](https://www.facebook.com/groups/awsstudygroupfcj/posts/2352451235519835)
+
 When using AWS, have you ever wondered why your monthly bill keeps rising even when your application does not have much traffic?
 
 Often the cause is not user volume, but inefficient resource management — such as forgetting to stop EC2 instances, over-provisioning server sizes, or keeping data that is no longer needed.
