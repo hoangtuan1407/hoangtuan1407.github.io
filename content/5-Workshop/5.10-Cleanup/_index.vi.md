@@ -8,7 +8,7 @@ pre: " <b> 5.10. </b> "
 
 Sau khi hoàn tất kiểm thử E2E, quay video demo và đã được chấm điểm xong, bạn cần **dọn dẹp toàn bộ tài nguyên AWS theo đúng thứ tự bên dưới** để tránh phát sinh chi phí khi hết hạn Free Tier.
 
-> **Lưu ý:** Không chạy bước dọn dẹp này trước khi giảng viên/mentor kiểm tra xong link demo `http://56.10.69.119`.
+> **Lưu ý:** Không chạy bước dọn dẹp này trước khi giảng viên/mentor kiểm tra xong link demo `http://13.215.67.95`.
 
 ---
 
@@ -65,10 +65,10 @@ AWS không cho xóa trực tiếp một S3 Bucket còn chứa file bên trong, n
 ### Bước 6: Thu hồi quyền IP trên MongoDB Atlas
 
 1. Đăng nhập **MongoDB Atlas → Security → Network Access**.
-2. Tìm dòng IP của EC2 (`56.10.69.119/32` — *ProShop EC2*) → bấm **DELETE** → **Confirm**.
+2. Tìm dòng IP của EC2 (`13.215.67.95/32` — *ProShop EC2*) → bấm **DELETE** → **Confirm**.
 3. Nếu không dùng cơ sở dữ liệu nữa, vào **Database → Clusters** bấm dấu `...` ở cụm `minimusic-cluster` chọn **Pause** hoặc **Terminate**.
 
-{{< asset-image src="images/proshop/cleanup-atlas.png" alt="Xóa địa chỉ IP EC2 56.10.69.119/32 khỏi MongoDB Atlas IP Access List" >}}
+{{< asset-image src="images/proshop/cleanup-atlas.png" alt="Xóa địa chỉ IP EC2 13.215.67.95/32 khỏi MongoDB Atlas IP Access List" >}}
 
 ---
 

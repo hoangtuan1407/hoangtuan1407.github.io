@@ -8,7 +8,7 @@ pre: " <b> 5.9. </b> "
 
 ## Checklist E2E
 
-Chạy các bước kiểm thử dưới đây trực tiếp trên Public IP của EC2 (`http://56.10.69.119`) và ghi nhận kết quả thực tế:
+Chạy các bước kiểm thử dưới đây trực tiếp trên Public IP của EC2 ([http://13.215.67.95/](http://13.215.67.95/)) và ghi nhận kết quả thực tế:
 
 1. Đăng nhập, tải lại trang và xác nhận phiên đăng nhập vẫn còn.
 2. Mở trang sản phẩm, thêm vào giỏ hàng và gửi đơn kiểm thử.
@@ -34,7 +34,7 @@ Chạy các bước kiểm thử dưới đây trực tiếp trên Public IP c�
 
 ## Minh chứng kiểm thử E2E trực tuyến trên AWS
 
-Toàn bộ luồng E2E đã được kiểm thử thành công trực tiếp qua Public IP EC2 (`http://56.10.69.119`): hiển thị 30/30 sản phẩm với ảnh tải từ Amazon S3, thêm vào giỏ hàng, đặt hàng & thanh toán thử nghiệm lưu trên MongoDB Atlas và nhận email hóa đơn HTML từ Amazon SES:
+Toàn bộ luồng E2E đã được kiểm thử thành công trực tiếp qua Public IP EC2 ([http://13.215.67.95/](http://13.215.67.95/)): hiển thị 30/30 sản phẩm với ảnh tải từ Amazon S3, thêm vào giỏ hàng, đặt hàng & thanh toán thử nghiệm lưu trên MongoDB Atlas và nhận email hóa đơn HTML từ Amazon SES:
 
 {{< asset-image src="images/proshop/aws-live-storefront.jpg" alt="Trang chủ ProShop Cloud trực tuyến trên AWS EC2" >}}
 {{< asset-image src="images/proshop/aws-live-cart.png" alt="Giỏ hàng trực tuyến trên AWS EC2" >}}

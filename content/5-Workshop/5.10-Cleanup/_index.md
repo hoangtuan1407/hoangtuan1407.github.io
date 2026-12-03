@@ -8,7 +8,7 @@ pre: " <b> 5.10. </b> "
 
 After finishing E2E verification, recording the demo video, and completing grading, **clean up all AWS resources in the order below** to avoid post-Free Tier charges.
 
-> **Important:** Do not run cleanup while instructors or mentors are still evaluating the live URL `http://56.10.69.119`.
+> **Important:** Do not run cleanup while instructors or mentors are still evaluating the live URL `http://13.215.67.95`.
 
 ---
 
@@ -58,10 +58,10 @@ After finishing E2E verification, recording the demo video, and completing gradi
 
 ### Step 6: Remove EC2 IP from MongoDB Atlas
 
-1. Open **MongoDB Atlas → Network Access** and delete the EC2 IP entry (`56.10.69.119/32`).
+1. Open **MongoDB Atlas → Network Access** and delete the EC2 IP entry (`13.215.67.95/32`).
 2. Optionally **Pause** or **Terminate** the cluster under **Database → Clusters** if no longer needed.
 
-{{< asset-image src="images/proshop/cleanup-atlas.png" alt="Deleting EC2 IP 56.10.69.119/32 from MongoDB Atlas IP Access List" >}}
+{{< asset-image src="images/proshop/cleanup-atlas.png" alt="Deleting EC2 IP 13.215.67.95/32 from MongoDB Atlas IP Access List" >}}
 
 ---
 

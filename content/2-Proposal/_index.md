@@ -63,7 +63,7 @@ The AWS Cloud architecture is detailed across three diagrams: system overview, M
 ### 5. Timeline & Milestones  
 - *Phase 1 — AWS Foundations (Weeks 1 – 7)*: Complete all 16 *Explore AWS Services* modules (Account, Budgets, Support, IAM, IAM Role, Cloud9, VPC, EC2, AWS CLI, Lightsail, S3, RDS, Auto Scaling, CloudWatch, Route 53, Highly Available Web App).  
 - *Phase 2 — Project Preparation & Integration (Weeks 8 – 9)*: Finalize the 5-member team topic, design architecture/ERD, integrate S3 & SES into the backend, complete the 30-product storefront UI, and push code to GitHub Phuc0705/ProShop-v2.  
-- *Phase 3 — Live Deployment & E2E Testing (Week 10)*: Provision AWS infrastructure (ap-southeast-1), deploy live on EC2 (http://56.10.69.119), migrate all 30/30 product images to S3, and test live SES confirmation emails.  
+- *Phase 3 — Live Deployment & E2E Testing (Week 10)*: Provision AWS infrastructure (ap-southeast-1), deploy live on EC2 ([http://13.215.67.95/](http://13.215.67.95/)), migrate all 30/30 product images to S3, and test live SES confirmation emails.  
 - *Phase 4 — Finalization, Defense & Cleanup (Weeks 11 – 12, planned)*: Record demo video, monitor operations and costs, rehearse final project defense, and clean up AWS resources after evaluation.  
 
 ### 6. Budget Estimation  

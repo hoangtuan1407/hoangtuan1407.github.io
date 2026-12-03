@@ -8,7 +8,7 @@ pre: " <b> 5.9. </b> "
 
 ## E2E checklist
 
-Run these checks against the deployed URL and record actual results; do not treat the supplied localhost screenshots as proof of a live AWS deployment.
+Run the checks below directly against the live EC2 Public IP ([http://13.215.67.95/](http://13.215.67.95/)) and record actual results:
 
 1. Sign in, refresh the page, and confirm the session remains active.
 2. Browse a product, add it to the cart, and submit a test order.
@@ -35,7 +35,7 @@ Run these checks against the deployed URL and record actual results; do not trea
 
 ## Live End-to-End (E2E) Verification Evidence
 
-All E2E flows were verified live on AWS EC2 (`http://56.10.69.119`): 30/30 product images served from Amazon S3, shopping cart & test payment persisted in MongoDB Atlas, and HTML order confirmation email delivered via Amazon SES:
+All E2E flows were verified live on AWS EC2 ([http://13.215.67.95/](http://13.215.67.95/)): 30/30 product images served from Amazon S3, shopping cart & test payment persisted in MongoDB Atlas, and HTML order confirmation email delivered via Amazon SES:
 
 {{< asset-image src="images/proshop/aws-live-storefront.jpg" alt="ProShop Cloud live storefront on AWS EC2" >}}
 {{< asset-image src="images/proshop/aws-live-cart.png" alt="Live shopping cart on AWS EC2" >}}

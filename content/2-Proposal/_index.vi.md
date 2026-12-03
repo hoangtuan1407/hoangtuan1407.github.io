@@ -63,7 +63,7 @@ Hệ thống triển khai trên AWS Cloud được minh họa qua 3 sơ đồ: k
 ### 5. Lộ trình & Mốc triển khai  
 - *Giai đoạn 1 — Học nền tảng AWS (Tuần 1 – Tuần 7)*: Hoàn thành trọn bộ 16 bài học *Explore AWS Services* (Account, Budgets, Support, IAM, IAM Role, Cloud9, VPC, EC2, AWS CLI, Lightsail, S3, RDS, Auto Scaling, CloudWatch, Route 53, Highly Available Web App).  
 - *Giai đoạn 2 — Chuẩn bị & Tích hợp dự án (Tuần 8 – Tuần 9)*: Chốt đề tài nhóm 5 thành viên, vẽ kiến trúc/ERD, tích hợp S3 & SES vào backend, hoàn thiện giao diện 30 sản phẩm và đẩy code lên GitHub Phuc0705/ProShop-v2.  
-- *Giai đoạn 3 — Triển khai Live & Kiểm thử E2E (Tuần 10)*: Dựng hạ tầng AWS (ap-southeast-1), triển khai live trên EC2 (http://56.10.69.119), di chuyển 30/30 ảnh lên S3 và kiểm thử nhận email SES thật.  
+- *Giai đoạn 3 — Triển khai Live & Kiểm thử E2E (Tuần 10)*: Dựng hạ tầng AWS (ap-southeast-1), triển khai live trên EC2 ([http://13.215.67.95/](http://13.215.67.95/)), di chuyển 30/30 ảnh lên S3 và kiểm thử nhận email SES thật.  
 - *Giai đoạn 4 — Hoàn thiện, Bảo vệ & Dọn dẹp (Tuần 11 – Tuần 12, dự kiến)*: Quay video demo, theo dõi vận hành/chi phí, tổng duyệt bảo vệ đồ án cuối khóa và dọn dẹp tài nguyên sau khi chấm điểm.  
 
 ### 6. Ước tính ngân sách  
